@@ -2,7 +2,7 @@
 
 **QuizVerse** is a fast-paced, multiplayer quiz battle web app designed to make learning fun and competitive for high school students. Players join live quiz rooms, answer timed questions across various subjects, and earn points, streaks, and ranks. It’s gamified learning that keeps students engaged, motivated, and always coming back for more.
 
-[**➡️ Live Demo Link**]()
+[**➡️ Live Demo Link**](https://projectmahe.github.io/QuizVerse/)
 
 ---
 
