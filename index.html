@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuizVerse | Welcome</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <!-- ✅ Nav Bar -->
+  <nav>
+    <div class="nav-title">📚 QuizVerse</div>
+    <div class="nav-links">
+      <a href="dashboard.html">🎮 Quiz</a>
+      <a href="leaderboard.html">🏆 Leaderboard</a>
+    </div>
+  </nav>
+  <div class="home-container">
+    <h1>QuizVerse</h1>
+    <p>Multiplayer quiz battles to boost your brain. Select a subject and dive in!</p>
+    <div class="card">
+      <label for="subject">Choose Subject:</label>
+      <select id="subject">
+        <option value="general">General Knowledge</option>
+        <option value="math">Math</option>
+        <option value="science">Science</option>
+        <option value="history">History</option>
+        <option value="english">English</option>
+      </select>
+      <label for="playerName">Enter Your Name:</label>
+      <input type="text" id="playerName" placeholder="Player 1" />
+      <button onclick="startGame()">Start Quiz</button>
+    </div>
+  </div>
+  <footer>© 2025 QuizVerse. All rights reserved.</footer>
+  <script>
+    function startGame() {
+      const subject = document.getElementById('subject').value;
+      const name = document.getElementById('playerName').value.trim();
+      
+      if (!name) {
+        alert("Please enter your name to continue.");
+        return;
+      }
+
+      // Store data to localStorage to use in dashboard
+      localStorage.setItem('quizSubject', subject);
+      localStorage.setItem('playerName', name);
+
+      // Navigate to dashboard.html
+      window.location.href = "dashboard.html";
+    }
+  </script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

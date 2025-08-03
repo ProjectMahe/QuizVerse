@@ -1,0 +1,262 @@
+/* === Global Styles === */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #38b2ac, #4299e1);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* === Nav Bar === */
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-size: 1rem;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* === Footer === */
+footer {
+  text-align: center;
+  font-size: 0.8rem;
+  margin-top: auto;
+  padding: 10px;
+  opacity: 0.8;
+}
+
+/* === Home Page Centered === */
+.home-container {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Home Title & Subtext */
+.home-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.home-container p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* Home Form Elements */
+.card {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  width: 300px;
+  text-align: center;
+}
+
+.card label {
+  display: block;
+  margin-top: 20px;
+}
+
+.card label:first-of-type {
+  margin-top: 0;
+}
+
+.card input[type="text"],
+.card select,
+.card button {
+  padding: 10px 15px;
+  margin-top: 15px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.card select {
+  background-color: white;
+  color: #333;
+}
+
+.card input[type="text"] {
+  background-color: white;
+  color: #333;
+}
+
+.card button {
+  background-color: #2f855a;
+  color: white;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background-color: #276749;
+  transform: scale(1.05);
+}
+
+/* === Quiz Dashboard === */
+.quiz-container {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#question {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.option-btn {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin: 10px 0;
+  width: 100%;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.option-btn:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.option-btn.correct {
+  background-color: #48bb78;
+}
+
+.option-btn.wrong {
+  background-color: #e53e3e;
+}
+
+#score,
+#streak,
+#playerNameDisplay {
+  margin: 10px 0;
+  font-size: 1.1rem;
+}
+
+/* === Leaderboard === */
+#leaderboardList {
+  margin-top: 30px;
+  list-style-type: none;
+  padding: 0;
+  width: 100%;
+  max-width: 500px;
+}
+
+#leaderboardList li {
+  background-color: rgba(255, 255, 255, 0.1);
+  margin: 10px 0;
+  padding: 15px 20px;
+  border-radius: 10px;
+  font-size: 1rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.back-button {
+  margin-top: 30px;
+  padding: 10px 20px;
+  background-color: #2c5282;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  background-color: #2a4365;
+}
+
+/* === Responsive Design === */
+@media (max-width: 600px) {
+  .home-container h1 {
+    font-size: 2rem;
+  }
+
+  .card,
+  #leaderboardList {
+    width: 90%;
+  }
+
+  .option-btn {
+    font-size: 0.95rem;
+  }
+}
+
+/* === Dark Mode Styles === */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: linear-gradient(to right, #1a202c, #2d3748);
+    color: white;
+  }
+
+  .card,
+  .option-btn,
+  #leaderboardList li {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: white;
+  }
+
+  .card select,
+  .card input[type="text"] {
+    background-color: #2d3748;
+    color: white;
+  }
+
+  .card button {
+    background-color: #319795;
+  }
+
+  .card button:hover {
+    background-color: #2c7a7b;
+  }
+
+  .back-button {
+    background-color: #4a5568;
+  }
+
+  .back-button:hover {
+    background-color: #2d3748;
+  }
+}

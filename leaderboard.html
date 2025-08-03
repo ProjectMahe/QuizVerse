@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leaderboard | QuizVerse</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-title">🏠 QuizVerse</a>
+    <div class="nav-links">
+      <a href="dashboard.html">🎮 Quiz</a>
+      <a href="leaderboard.html">🏆 Leaderboard</a>
+    </div>
+  </nav>
+
+  <div id="leaderboard" class="home-container" style="padding-top: 3rem;">
+    <h2 style="font-size: 2rem; margin-bottom: 1rem;">🏆 Leaderboard</h2>
+
+    <ul id="leaderboardList">
+      <!-- Populated by JS -->
+    </ul>
+
+    <style>
+      .back-button {
+  background-color: #2196F3;     /* Blue background */
+  color: white;                  /* White text */
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.back-button:hover {
+  background-color: #1976D2;     /* Darker blue on hover */
+  transform: scale(1.05);
+}
+    </style>
+    <button class="back-button" onclick="goBackToHome()">⬅️ Back to Home</button>
+    <script>
+      function goBackToHome() {
+  window.location.href = "index.html";
+}
+    </script>
+  </div>
+
+  <footer>© 2025 QuizVerse. All rights reserved.</footer>
+
+</body>
+</html>
